@@ -24,12 +24,15 @@ npm-debug.log*
 
 # Runtime artifacts from demo.ts (adapter/bridge outputs)
 tasks.json
+tasks.test.json
 notifications.log
-roadmap.md
-adapter.md
-bridge.md
-composite.md
-bridge-explained.md
+
+# Local per-person planning docs (root only — NOT the docs/ deliverables)
+/roadmap.md
+/adapter.md
+/bridge.md
+/composite.md
+/bridge-explained.md
 
 
 
