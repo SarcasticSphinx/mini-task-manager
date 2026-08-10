@@ -3,8 +3,6 @@ import * as path from "node:path";
 import type { NotificationSender } from "./NotificationSender";
 
 /**
- * Bridge pattern — Concrete Implementor.
- *
  * Delivers a notification message by appending a timestamped line
  * to a log file on disk. Creates the file (and parent directory)
  * on first use if it doesn't exist yet.

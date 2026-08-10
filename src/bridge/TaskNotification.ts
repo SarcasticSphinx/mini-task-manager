@@ -2,15 +2,6 @@ import type { NotificationSender } from "./NotificationSender";
 import { ConsoleNotificationSender } from "./ConsoleNotificationSender";
 import { LogFileNotificationSender } from "./LogFileNotificationSender";
 
-/**
- * Bridge pattern — Abstraction.
- *
- * Knows about task-related EVENTS (created, completed, ...) but has
- * no idea HOW the resulting message gets delivered. Delivery is
- * delegated entirely to whichever NotificationSender it was built with,
- * so a caller can swap Console <-> LogFile (or add a new sender later)
- * without this class ever changing.
- */
 export class TaskNotification {
   constructor(private readonly sender: NotificationSender) {}
 
